@@ -1,0 +1,24 @@
+:root {
+    --cor-fundo: #3D0014;
+    --cor-principal: #91002F;
+    --cor-secundaria: #007291;
+    --cor-destaque: #9fdcec;
+    --cor-texto: #fffac8;
+  }
+  body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+  .caixa-principal {
+    background-color: var(--cor-principal);
+    width: 90%;
+    text-align: center;
+    padding: 20px;
+  }
+  h1 {
+    color: var(--cor-destaque);
+  }
